@@ -14,7 +14,7 @@ from datetime import datetime
 # 支持多个地区，用逗号隔开，例如 "SJC,LAX,HKG,FRA,NRT"
 # 💡 新手不知道有什么地区？可以直接填 "ALL"，系统会全区盲扫并自动创建所有能扫到的地区子域名！
 # ==========================================
-DEFAULT_REGIONS = "SJC"
+DEFAULT_REGIONS = "PDX"
 
 # 🏷️ 地区子域名前缀（可选，默认留空不影响原来的命名）
 # 子域名最终会拼成： {SUBDOMAIN_PREFIX}{地区}.{CF_TARGET_DOMAIN}
